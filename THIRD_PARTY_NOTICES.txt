@@ -5695,7 +5695,7 @@ Used by:
 - crypto-common 0.2.2
 - digest 0.11.3
 - hybrid-array 0.4.15
-- sha2 0.11.1
+- sha2 0.11.2
 
                               Apache License
                         Version 2.0, January 2004
@@ -10008,7 +10008,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-- unix-ancillary 0.6.2
+- unix-ancillary 0.6.3
 
 MIT License
 
