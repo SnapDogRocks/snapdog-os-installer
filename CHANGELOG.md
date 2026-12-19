@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.8](https://github.com/SnapDogRocks/snapdog-os-installer/compare/v0.2.7...v0.2.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update serde_json and yanked crates to clear advisories ([#59](https://github.com/SnapDogRocks/snapdog-os-installer/issues/59)) ([3f0fe46](https://github.com/SnapDogRocks/snapdog-os-installer/commit/3f0fe468a69c6b0e013803d8919eef3b2d848fc9))
+
 ## [0.2.7](https://github.com/SnapDogRocks/snapdog-os-installer/compare/v0.2.6...v0.2.7) (2026-11-23)
 
 
