@@ -98,7 +98,7 @@ jobs:
         with:
           key: release-quality
       - name: Install pinned Rust tools
-        uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
+        uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: cargo-about@0.9.2,cargo-deny@0.20.2,cargo-nextest@0.9.143
       # Checksum-verified release, built from the Go module proxy when GitHub does not deliver it.
@@ -246,7 +246,7 @@ jobs:
           name: unsigned-windows-${{ matrix.arch }}
           path: ${{ runner.temp }}/windows
       - name: Sign in to Azure with OIDC
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ secrets.AZURE_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
@@ -645,7 +645,7 @@ jobs:
     steps:
       - name: Mint short-lived website automation token
         id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           app-id: ${{ vars.RELEASE_PLEASE_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_PLEASE_APP_PRIVATE_KEY }}
