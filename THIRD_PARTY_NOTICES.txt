@@ -1392,10 +1392,12 @@ Used by:
 - windows-future 0.3.2
 - windows-implement 0.60.2
 - windows-interface 0.59.3
+- windows-link 0.101.0
 - windows-link 0.2.1
 - windows-numerics 0.3.1
 - windows-result 0.4.1
 - windows-strings 0.5.1
+- windows-sys 0.101.0
 - windows-sys 0.52.0
 - windows-sys 0.59.0
 - windows-sys 0.61.2
